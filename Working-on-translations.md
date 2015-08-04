@@ -49,6 +49,6 @@ tracker, and we'll fix it for you.
 
 ### Translating the interface to a new language
 
-- Add the language in _/conf/application.conf_ file as indicated (here)[https://www.playframework.com/documentation/2.3.x/ScalaI18N#Specifying-languages-supported-by-your-application].
-- Create a new file _/po/<yourlang>.po_
-- Initialize the new catalog using _/po/template.pot_
+- Add the language in ```/conf/application.conf``` file as indicated [here](https://www.playframework.com/documentation/2.3.x/ScalaI18N#Specifying-languages-supported-by-your-application).
+- Create a new file ```/po/<yourlang>.po```
+- Initialize the new catalog using ```/po/template.pot```
