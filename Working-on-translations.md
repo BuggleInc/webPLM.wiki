@@ -1,3 +1,21 @@
+The webPLM project grants a web interface to [the PLM](https://github.com/BuggleInc/PLM). Here you can find a tutorial on how to translate this new interface. 
+
+### WebPLM's content
+
+WebPLM being an UI, the content to translate is limited to:
+- The menu items.
+- The buttons' and forms' labels.
+- The pages' titles.
+- The notifications.
+
+However, some content is NOT from **webPLM** but is provided by the **PLM** itself, like:
+- The lessons' descriptions.
+- The exercises' instructions.
+- The execution result.
+- The worlds' APIs.
+
+If you need to change one of these items, you should look at [the PLM documentation](https://github.com/BuggleInc/PLM/wiki/Working-on-translations) instead.
+
 ## Interface's Translation Quick Guide
 
 To translate the interface, we use [angular-gettext](https://angular-gettext.rocketeer.be/). You can find all its documentation on the website but here is a quick guide for translators:
