@@ -3,14 +3,14 @@
 In order to Blockly to work, we need to fulfill three steps:
 - [Add the Blockly entity](Add-Blockly-to-an-exercise#add-the-blockly-entity).
 - [Create a new block](Add-Blockly-to-an-exercise#create-a-new-block).
-- [Create an exercise's toolbox](Add-Blockly-to-an-exercise#create-an-exercise's-toolbox), which provide the set of blocks the user can use to solve the exercise.
+- [Create an exercise's toolbox](Add-Blockly-to-an-exercise#create-an-exercises-toolbox), which provide the set of blocks the user can use to solve the exercise.
 
 ## Add the Blockly entity
 
 As for other languages, we need first to add a new entity for the Blockly language. 
 - In the [PLM](https://github.com/BuggleInc/PLM) sources, find the folder containing the exercise you are working on (for example ```https://github.com/BuggleInc/PLM/tree/master/src/lessons/welcome/summative```).
 - Then copy ```/path/to/exercise/<yourexercise>Entity.py``` to ```/path/to/exercise/<yourexercise>Entity.blockly```
-- You will then need to [add a toolbox](Add-Blockly-to-an-exercise#create-an-exercise's-toolbox) for this exercise.
+- You will then need to [add a toolbox](Add-Blockly-to-an-exercise#create-an-exercises-toolbox) for this exercise.
 
 ## Create a new block
 
